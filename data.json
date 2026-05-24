@@ -1,0 +1,93 @@
+{
+  "last_updated": "2026-05-21T06:00:00+09:00",
+  "generated_by": "manual-seed",
+  "locations": [
+    {
+      "id": "seoul",
+      "name": "Seoul",
+      "country": "South Korea",
+      "emoji": "🇰🇷",
+      "timezone": "Asia/Seoul",
+      "weather": {
+        "icon": "⛅",
+        "condition": "Partly cloudy",
+        "temp_c": 22,
+        "high_c": 26,
+        "low_c": 15,
+        "feels_like_c": 22,
+        "humidity": 55,
+        "wind_kph": 12,
+        "precip_chance": 10
+      },
+      "highlight": {
+        "holiday": {
+          "name": "Buddha's Birthday",
+          "note": "National public holiday — lanterns and temple visits across the country."
+        },
+        "news": {
+          "headline": "Seoul expands late-night subway service on weekends",
+          "summary": "Lines 2 and 9 will run an extra hour to ease nightlife congestion."
+        },
+        "quote": {
+          "text": "The best way to predict the future is to create it.",
+          "author": "Peter Drucker"
+        }
+      }
+    },
+    {
+      "id": "hanoi",
+      "name": "Hanoi",
+      "country": "Vietnam",
+      "emoji": "🇻🇳",
+      "timezone": "Asia/Ho_Chi_Minh",
+      "weather": {
+        "icon": "🌧️",
+        "condition": "Light rain",
+        "temp_c": 31,
+        "high_c": 34,
+        "low_c": 27,
+        "feels_like_c": 38,
+        "humidity": 82,
+        "wind_kph": 9,
+        "precip_chance": 70
+      },
+      "highlight": {
+        "holiday": null,
+        "news": {
+          "headline": "Hanoi rolls out new electric bus routes downtown",
+          "summary": "Three new zero-emission lines connect the Old Quarter to West Lake this month."
+        },
+        "quote": {
+          "text": "It always seems impossible until it's done.",
+          "author": "Nelson Mandela"
+        }
+      }
+    },
+    {
+      "id": "san_francisco",
+      "name": "San Francisco",
+      "country": "United States",
+      "emoji": "🇺🇸",
+      "timezone": "America/Los_Angeles",
+      "weather": {
+        "icon": "🌫️",
+        "condition": "Morning fog",
+        "temp_c": 14,
+        "high_c": 18,
+        "low_c": 11,
+        "feels_like_c": 13,
+        "humidity": 78,
+        "wind_kph": 18,
+        "precip_chance": 5
+      },
+      "highlight": {
+        "holiday": null,
+        "news": null,
+        "quote": {
+          "text": "Whatever you are, be a good one.",
+          "author": "Abraham Lincoln"
+        }
+      }
+    }
+  ]
+}
